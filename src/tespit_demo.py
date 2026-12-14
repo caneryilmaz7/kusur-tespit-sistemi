@@ -10,7 +10,7 @@ from ultralytics import YOLO
 def videoyu_isle(
     video_yolu: str,
     model_adi: str = "yolo11n.pt",
-    guven_esigi: float = 0.40,
+    guven_esigi: float = 0.50,
     kayit_araligi_sn: float = 1.5,
 ) -> None:
     yol = Path(video_yolu)
@@ -188,6 +188,6 @@ if __name__ == "__main__":
     videoyu_isle(
         "data/test2_urun.mp4",
         model_adi="yolo11n.pt",
-        guven_esigi=0.40,
+        guven_esigi=0.50,
         kayit_araligi_sn=1.5,
     )
