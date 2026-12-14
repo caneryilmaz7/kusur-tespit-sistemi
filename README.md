@@ -2,7 +2,7 @@
 
 Yerel video veya kamera akışından geçen nesneleri/parçaları inceleyen, tespitleri işaretleyen ve kusurlu kareleri kayıt altına alan Python tabanlı görüntü işleme projesi.
 
-\# Gerçek Zamanlı Hata ve Kusur Tespit Sistemi
+# Gerçek Zamanlı Hata ve Kusur Tespit Sistemi
 
 
 
@@ -10,11 +10,11 @@ Yerel `.mp4` video veya kamera akışından kareleri okuyup `OpenCV` ve `Ultraly
 
 
 
-\## Klasör Yapısı
+## Klasör Yapısı
 
 
 
-\- `src/tespit\_demo.py`: Video okuma, YOLO çıkarımı, görsel/CSV kaydı ve özet rapor üretimi
+\- `src/tespit_demo.py`: Video okuma, YOLO çıkarımı, görsel/CSV kaydı ve özet rapor üretimi
 
 \- `data/`: Yerel test videoları (`.gitignore` kapsamında sürüm dışı)
 
@@ -22,7 +22,7 @@ Yerel `.mp4` video veya kamera akışından kareleri okuyup `OpenCV` ve `Ultraly
 
 
 
-\## Kurulum ve Çalıştırma
+## Kurulum ve Çalıştırma
 
 
 
@@ -34,5 +34,5 @@ source venv/Scripts/activate
 
 pip install -r requirements.txt
 
-python src/tespit\_demo.py
+python src/tespit_demo.py
 
