@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+defects/
+runs/
+data/*.mp4
+data/*.avi
+*.pt
+*.db
+.DS_Store
